@@ -1,0 +1,21 @@
+{
+  "node": {
+    "408f5ec0168fc947fd90166f068bd7158d07007f84": {
+      "workers": {
+        "app/donate/page": {
+          "moduleId": 60541,
+          "async": false,
+          "exportedName": "createDonationCheckoutSession",
+          "filename": "lib/actions/donations.ts"
+        }
+      },
+      "layer": {
+        "app/donate/page": "action-browser"
+      },
+      "filename": "lib/actions/donations.ts",
+      "exportedName": "createDonationCheckoutSession"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "/1wDd7R+hWxFZhlMa8G4CTe6VEpg0BIl153ntPSlAHY="
+}

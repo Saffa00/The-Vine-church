@@ -1,0 +1,63 @@
+{
+  "app": {
+    "[project]/app/_not-found/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/about/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/donate/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/events/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/media/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/ministries/children/events/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/ministries/children/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/ministries/reformance/events/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/ministries/reformance/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/ministries/women/events/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/ministries/women/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/ministries/youth/events/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/ministries/youth/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ],
+    "[project]/app/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/248e1dc0efc99276-s.p.8a6b2436.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

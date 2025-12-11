@@ -1,0 +1,20 @@
+{
+  "node": {
+    "402af30767dc9487218682fa3c433c67a794495f2e": {
+      "workers": {
+        "app/donate/page": {
+          "moduleId": "[project]/church-website-build/.next-internal/server/app/donate/page/actions.js { ACTIONS_MODULE0 => \"[project]/church-website-build/lib/actions/donations.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createDonationCheckoutSession",
+          "filename": "church-website-build/lib/actions/donations.ts"
+        }
+      },
+      "layer": {
+        "app/donate/page": "action-browser"
+      },
+      "exportedName": "createDonationCheckoutSession",
+      "filename": "church-website-build/lib/actions/donations.ts"
+    }
+  },
+  "edge": {}
+}

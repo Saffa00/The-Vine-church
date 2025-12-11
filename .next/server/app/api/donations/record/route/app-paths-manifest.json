@@ -1,0 +1,3 @@
+{
+  "/api/donations/record/route": "app/api/donations/record/route.js"
+}

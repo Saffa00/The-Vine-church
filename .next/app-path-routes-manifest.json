@@ -1,0 +1,22 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/api/donations/orange-money/route": "/api/donations/orange-money",
+  "/api/donations/record/route": "/api/donations/record",
+  "/api/events/route": "/api/events",
+  "/api/media/route": "/api/media",
+  "/api/newsletter/route": "/api/newsletter",
+  "/donate/page": "/donate",
+  "/events/page": "/events",
+  "/media/page": "/media",
+  "/ministries/children/events/page": "/ministries/children/events",
+  "/ministries/children/page": "/ministries/children",
+  "/ministries/reformance/events/page": "/ministries/reformance/events",
+  "/ministries/reformance/page": "/ministries/reformance",
+  "/ministries/women/events/page": "/ministries/women/events",
+  "/ministries/women/page": "/ministries/women",
+  "/ministries/youth/events/page": "/ministries/youth/events",
+  "/ministries/youth/page": "/ministries/youth",
+  "/page": "/"
+}

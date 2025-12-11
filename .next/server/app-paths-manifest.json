@@ -1,0 +1,22 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/api/donations/orange-money/route": "app/api/donations/orange-money/route.js",
+  "/api/donations/record/route": "app/api/donations/record/route.js",
+  "/api/events/route": "app/api/events/route.js",
+  "/api/media/route": "app/api/media/route.js",
+  "/api/newsletter/route": "app/api/newsletter/route.js",
+  "/donate/page": "app/donate/page.js",
+  "/events/page": "app/events/page.js",
+  "/media/page": "app/media/page.js",
+  "/ministries/children/events/page": "app/ministries/children/events/page.js",
+  "/ministries/children/page": "app/ministries/children/page.js",
+  "/ministries/reformance/events/page": "app/ministries/reformance/events/page.js",
+  "/ministries/reformance/page": "app/ministries/reformance/page.js",
+  "/ministries/women/events/page": "app/ministries/women/events/page.js",
+  "/ministries/women/page": "app/ministries/women/page.js",
+  "/ministries/youth/events/page": "app/ministries/youth/events/page.js",
+  "/ministries/youth/page": "app/ministries/youth/page.js",
+  "/page": "app/page.js"
+}
